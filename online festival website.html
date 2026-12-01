@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Festival Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎉 Festival World 🎉</h1>
+    <p>Celebrate Every Festival!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#festivals">Festivals</a>
+    <a href="#traditions">Traditions</a>
+    <a href="#ideas">Celebration Ideas</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Welcome to Festival World</h2>
+    <p>Discover festivals, cultures and traditions around the world.</p>
+    <button onclick="showWelcome()">Explore Now</button>
+</section>
+
+<section id="festivals">
+    <h2>Popular Festivals</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🪔 Diwali</h3>
+            <p>Festival of Lights. People decorate homes with diyas and rangoli.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Holi</h3>
+            <p>Festival of Colours. People celebrate with colours and sweets.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌙 Eid</h3>
+            <p>A festival celebrated with prayers, food and sharing happiness.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎄 Christmas</h3>
+            <p>Celebration of the birth of Jesus Christ with gifts and decorations.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌺 Durga Puja</h3>
+            <p>A beautiful festival celebrating Goddess Durga.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏮 Lunar New Year</h3>
+            <p>A new year celebration with family gatherings and lanterns.</p>
+        </div>
+    </div>
+</section>
+
+<section id="traditions">
+    <h2>Festival Traditions</h2>
+    <div class="cards">
+        <div class="card">🪔 Decorating Homes</div>
+        <div class="card">🍬 Sharing Sweets</div>
+        <div class="card">🙏 Prayers</div>
+        <div class="card">🎵 Music and Dance</div>
+    </div>
+</section>
+
+<section id="ideas">
+    <h2>Celebration Ideas</h2>
+    <div class="cards">
+        <div class="card">🏠 Decorate Your Home</div>
+        <div class="card">🍲 Prepare Special Food</div>
+        <div class="card">🎲 Play Festival Games</div>
+        <div class="card">🌱 Celebrate Eco-Friendly</div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Festival Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=500" alt="Festival decoration">
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=500" alt="Festival celebration">
+        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=500" alt="Christmas decoration">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500" alt="Festival lights">
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>Interactive Festival Quiz</h2>
+
+    <div class="quiz-box">
+        <h3 id="question">Which festival is known as the Festival of Lights?</h3>
+
+        <button class="answer" onclick="checkAnswer(0)">Holi</button>
+        <button class="answer" onclick="checkAnswer(1)">Diwali</button>
+        <button class="answer" onclick="checkAnswer(2)">Eid</button>
+        <button class="answer" onclick="checkAnswer(3)">Christmas</button>
+
+        <p id="result"></p>
+        <button id="next" onclick="nextQuestion()">Next Question</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Festival World | All Rights Reserved</p>
+    <p>Made with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
